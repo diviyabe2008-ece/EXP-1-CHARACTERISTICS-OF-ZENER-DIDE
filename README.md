@@ -39,12 +39,13 @@ Reverse Bias
 
 <img width="638" height="794" alt="image" src="https://github.com/user-attachments/assets/d2cbfc43-f873-4603-b6a3-349744150a06" />
 
-# Calculation 
-<img width="550" height="849" alt="image" src="https://github.com/user-attachments/assets/0aa17856-f45e-497b-b92e-b1917999b394" />
-	
 # Formula
 Forward Resistance:  RF = ΔVF / ΔIF  (Ω)
 Reverse Resistance:  RR = ΔVR / ΔIR  (Ω)
+
+# Calculation 
+<img width="550" height="849" alt="image" src="https://github.com/user-attachments/assets/0aa17856-f45e-497b-b92e-b1917999b394" />
+	
 
 # Result
 Thus the Zener diode characteristics were studied.
