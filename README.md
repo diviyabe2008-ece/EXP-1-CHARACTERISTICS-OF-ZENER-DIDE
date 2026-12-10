@@ -36,37 +36,15 @@ Reverse Bias
 12.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
     
 # Observation Table
-Forward Bias	Reverse Bias
-Voltage (V)	Current (mA)	Voltage (V)	Current (mA)
+
 <img width="638" height="794" alt="image" src="https://github.com/user-attachments/assets/d2cbfc43-f873-4603-b6a3-349744150a06" />
 
 # Calculation 
 <img width="550" height="849" alt="image" src="https://github.com/user-attachments/assets/0aa17856-f45e-497b-b92e-b1917999b394" />
-
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-Formula
+	
+# Formula
 Forward Resistance:  RF = ΔVF / ΔIF  (Ω)
 Reverse Resistance:  RR = ΔVR / ΔIR  (Ω)
-Calculation
-Forward Resistance:
-RF = [(0.74 − 0.73) / (3.30 − 2.53)] × 10³ ≈ 12 Ω
-Reverse Resistance:
-RR = [(5.12 − 5.11) / (1.87 − 1.37)] × 10³ = 20 Ω
-Result
+
+# Result
 Thus the Zener diode characteristics were studied.
