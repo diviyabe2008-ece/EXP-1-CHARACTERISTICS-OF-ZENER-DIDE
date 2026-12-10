@@ -1,8 +1,10 @@
 # EXP-1-CHARACTERISTICS-OF-ZENER-DIDE
-Experiment No.: 1
-Aim
+# Experiment No.: 1
+
+# Aim
 To plot the V-I characteristics of Zener Diode.
-Apparatus Required
+
+# Apparatus Required
 S. No.	Item	Range	Quantity
 1.	Zener diode	Z 5.8 V	1
 2.	Resistor	1 kΩ	1
@@ -11,14 +13,13 @@ S. No.	Item	Range	Quantity
 5.	Dual RPS	(0–30) V	1
 6.	Bread Board	–	1
 7.	Connecting Wires	–	1 bunch
-Theory
+# Theory
 Zener diode – The diodes, which are designed to operate in the breakdown region. The other name is avalanche diode. There are two types of breakdown in these diodes, namely avalanche and Zener breakdown. In avalanche breakdown, the conduction in reverse bias is due to avalanche multiplication of charge carriers. In Zener diode, breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage determines the breakdown voltage.
 
-Circuit diagram (forward and reverse bias)
+# Circuit diagram (forward and reverse bias)
+<img width="519" height="715" alt="image" src="https://github.com/user-attachments/assets/08a01c2a-a98f-4e3e-8e4b-2b9d8e31185c" />
 
-Procedure / simulation reference
-
-Procedure
+# Procedure
 Forward Bias
 1.	The connections are made as per the circuit diagram.
 2.	The power supply current overload is kept at maximum and then switched on.
@@ -33,9 +34,15 @@ Reverse Bias
 10.	The breakdown voltage is noted before the breakdown and connection is changed such that lower range ammeter is included in the circuit.
 11.	Graph is drawn between Vr and Ir.
 12.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
-Observation Table
+    
+# Observation Table
 Forward Bias	Reverse Bias
 Voltage (V)	Current (mA)	Voltage (V)	Current (mA)
+<img width="638" height="794" alt="image" src="https://github.com/user-attachments/assets/d2cbfc43-f873-4603-b6a3-349744150a06" />
+
+# Calculation 
+<img width="550" height="849" alt="image" src="https://github.com/user-attachments/assets/0aa17856-f45e-497b-b92e-b1917999b394" />
+
 			
 			
 			
