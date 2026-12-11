@@ -34,6 +34,9 @@ Reverse Bias
 10.	The breakdown voltage is noted before the breakdown and connection is changed such that lower range ammeter is included in the circuit.
 11.	Graph is drawn between Vr and Ir.
 12.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
+
+# Model Graph
+<img width="629" height="829" alt="image" src="https://github.com/user-attachments/assets/c0a53c1e-9eba-4d69-87a1-31bc7a34ad8f" />
     
 # Observation Table
 
